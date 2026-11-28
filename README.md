@@ -9,4 +9,4 @@ It transforms driving data into performance insights helping uncover driving pat
 
 **Engineered with:** Python · Streamlit · Pandas · NumPy · Scikit-learn · Random Forest
 
-**Drive smarter. Read the road. Understand the performance.**
+**Drive smarter. 
