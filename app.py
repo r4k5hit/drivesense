@@ -4,7 +4,7 @@ import plotly.express as px
 
 from analysis import analyze_journey
 
-# PAGE CONFIGURATION
+
 st.set_page_config(
     page_title="DriveSense AI",
     page_icon="🏎️",
